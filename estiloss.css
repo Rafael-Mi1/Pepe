@@ -1,0 +1,360 @@
+/* ==========================================================================
+   Paleta 60-30-10 (Blanco, Beige, Marrón)
+   ========================================================================== */
+:root {
+    /* 60% Dominante: Blanco */
+    --color-bg: #FAF8F5;
+    --color-white: #FFFFFF;
+
+    /* 30% Secundario: Beige */
+    --color-beige: #EFE7DD;
+    --color-border: #D6C6B2;
+
+    /* 10% Acento: Marrón */
+    --color-brown: #5C3D2E;
+    --color-brown-dark: #3E271C;
+
+    /* Textos con alto contraste */
+    --color-text: #2B1D14;
+    --color-text-muted: #59473C;
+
+    --radius: 12px;
+    --shadow: 0 8px 20px rgba(43, 29, 20, 0.08);
+}
+
+/* ==========================================================================
+   Reset y Base
+   ========================================================================== */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    line-height: 1.5;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex-grow: 1;
+}
+
+.container {
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+}
+
+/* ==========================================================================
+   Header: Título centrado y subrayado + Navegación
+   ========================================================================== */
+.site-header {
+    background-color: var(--color-white);
+    border-bottom: 1px solid var(--color-border);
+    padding: 2rem 0 1.5rem 0;
+    text-align: center;
+}
+
+.main-title {
+    display: inline-block;
+    font-size: clamp(2.5rem, 6vw, 3.75rem);
+    font-weight: 800;
+    color: var(--color-brown);
+    text-decoration: underline;
+    text-decoration-thickness: 3px;
+    text-underline-offset: 8px;
+    margin-bottom: 1.25rem;
+}
+
+.main-nav {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: var(--color-text);
+    font-weight: 600;
+    font-size: 0.95rem;
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+    border: 1.5px solid transparent;
+    transition: all 0.2s ease;
+}
+
+.nav-link:hover,
+.nav-link:focus-visible {
+    background-color: var(--color-beige);
+    color: var(--color-brown);
+}
+
+.nav-link.active {
+    background-color: var(--color-beige);
+    border-color: var(--color-border);
+    color: var(--color-brown);
+}
+
+/* ==========================================================================
+   Productos: Todos en una misma línea, mismo color y texto centrado
+   ========================================================================== */
+.products-section {
+    padding: 3.5rem 0;
+}
+
+.products-row {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.25rem;
+}
+
+.product-box {
+    background-color: var(--color-beige);
+    border: 1.5px solid var(--color-border);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    min-height: 150px;
+    padding: 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.product-title {
+    font-size: clamp(1.05rem, 2.5vw, 1.35rem);
+    font-weight: 700;
+    color: var(--color-text);
+}
+
+/* ==========================================================================
+   Sección de Ubicación: Información a la izquierda + Recuadro a la derecha
+   ========================================================================== */
+.location-section {
+    padding: 1rem 0 4.5rem 0;
+}
+
+.location-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 2rem;
+    align-items: stretch;
+    background-color: var(--color-white);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    padding: 2.25rem;
+}
+
+.location-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.section-title {
+    font-size: 1.6rem;
+    color: var(--color-text);
+}
+
+.location-description {
+    color: var(--color-text-muted);
+    font-size: 0.98rem;
+}
+
+.location-details {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    font-size: 0.95rem;
+    color: var(--color-text);
+    padding: 0.75rem 0;
+    border-top: 1px solid var(--color-border);
+    border-bottom: 1px solid var(--color-border);
+}
+
+.btn-link {
+    align-self: flex-start;
+    margin-top: 0.25rem;
+    display: inline-block;
+    text-decoration: none;
+    background-color: var(--color-brown);
+    color: var(--color-white);
+    font-weight: 600;
+    font-size: 0.95rem;
+    padding: 0.75rem 1.35rem;
+    border-radius: 8px;
+    transition: background-color 0.2s ease;
+}
+
+.btn-link:hover {
+    background-color: var(--color-brown-dark);
+}
+
+.btn-link:focus-visible {
+    outline: 3px solid var(--color-brown);
+    outline-offset: 2px;
+}
+
+/* Recuadro de ubicación con texto centrado */
+.location-box {
+    background-color: var(--color-beige);
+    border: 1.5px solid var(--color-border);
+    border-radius: var(--radius);
+    min-height: 240px;
+    padding: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.location-box-text {
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: var(--color-brown);
+}
+
+/* ==========================================================================
+   Formulario (registro.html): Campos separados por una línea
+   ========================================================================== */
+.form-section {
+    padding: 3.5rem 0 4.5rem 0;
+}
+
+.form-card {
+    background-color: var(--color-white);
+    max-width: 580px;
+    margin: 0 auto;
+    padding: 2.5rem;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    border: 1px solid var(--color-border);
+}
+
+.form-note {
+    font-size: 0.9rem;
+    color: var(--color-text-muted);
+    margin-top: 0.25rem;
+    margin-bottom: 1.5rem;
+}
+
+.user-form {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+    padding: 1.15rem 0;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.form-group:last-of-type {
+    border-bottom: none;
+    padding-bottom: 1.5rem;
+}
+
+.form-label {
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--color-text);
+}
+
+.required-mark {
+    color: #9E2A2B;
+    font-weight: 700;
+}
+
+.form-input {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    font-size: 1rem;
+    font-family: inherit;
+    color: var(--color-text);
+    background-color: var(--color-bg);
+    border: 1.5px solid var(--color-border);
+    border-radius: 8px;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.form-input:focus {
+    outline: none;
+    background-color: var(--color-white);
+    border-color: var(--color-brown);
+    box-shadow: 0 0 0 3px rgba(92, 61, 46, 0.2);
+}
+
+.btn-submit {
+    margin-top: 0.5rem;
+    padding: 0.9rem 1.5rem;
+    font-size: 1rem;
+    font-weight: 600;
+    font-family: inherit;
+    color: var(--color-white);
+    background-color: var(--color-brown);
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.btn-submit:hover {
+    background-color: var(--color-brown-dark);
+}
+
+.btn-submit:focus-visible {
+    outline: 3px solid var(--color-brown);
+    outline-offset: 2px;
+}
+
+/* ==========================================================================
+   Footer
+   ========================================================================== */
+.site-footer {
+    background-color: var(--color-brown);
+    color: var(--color-white);
+    text-align: center;
+    padding: 1.5rem 0;
+    font-size: 0.9rem;
+}
+
+/* ==========================================================================
+   Responsive
+   ========================================================================== */
+@media (max-width: 768px) {
+    .location-grid {
+        grid-template-columns: 1fr;
+        padding: 1.75rem;
+    }
+
+    .location-box {
+        min-height: 180px;
+    }
+}
+
+@media (max-width: 540px) {
+    .products-row {
+        gap: 0.6rem;
+    }
+
+    .product-box {
+        min-height: 110px;
+        padding: 0.75rem;
+    }
+
+    .form-card {
+        padding: 1.5rem;
+    }
+}

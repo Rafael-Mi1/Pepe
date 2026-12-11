@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda | Inicio</title>
+    <link rel="stylesheet" href="estiloss.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container">
+            <h1 class="main-title">Tienda</h1>
+            <nav class="main-nav" aria-label="Navegación principal">
+                <a href="index.html" class="nav-link active" aria-current="page">Inicio</a>
+                <a href="registro.html" class="nav-link">Registro de Datos</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Sección de 3 recuadros en una misma línea -->
+        <section class="products-section" aria-label="Productos disponibles">
+            <div class="container">
+                <div class="products-row">
+                    <article class="product-box">
+                        <h2 class="product-title">Producto 1</h2>
+                    </article>
+
+                    <article class="product-box">
+                        <h2 class="product-title">Producto 2</h2>
+                    </article>
+
+                    <article class="product-box">
+                        <h2 class="product-title">Producto 3</h2>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección de ubicación del local + recuadro al lado -->
+        <section class="location-section" aria-labelledby="location-heading">
+            <div class="container">
+                <div class="location-grid">
+                    <!-- Información de la ubicación (Izquierda) -->
+                    <article class="location-info">
+                        <h2 id="location-heading" class="section-title">Nuestro Local</h2>
+                        <p class="location-description">
+                            Visítanos en nuestra tienda principal para conocer de cerca todos nuestros productos y recibir atención personalizada.
+                        </p>
+                        <ul class="location-details">
+                            <li><strong>Dirección:</strong> Av. Los Robles 452, Piso 1, Distrito Central</li>
+                            <li><strong>Horario de atención:</strong> Lunes a Sábado de 9:00 a. m. a 7:00 p. m.</li>
+                            <li><strong>Referencia:</strong> A dos cuadras del Parque Principal</li>
+                            <li><strong>Teléfono:</strong> (01) 458-9210</li>
+                        </ul>
+                        <a href="registro.html" class="btn-link">Ir a registrar mis datos</a>
+                    </article>
+
+                    <!-- Recuadro con "Ubicación" centrado (Derecha) -->
+                    <div class="location-box" role="region" aria-label="Mapa o recuadro de ubicación">
+                        <span class="location-box-text">Ubicación</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2026 Tienda</p>
+        </div>
+    </footer>
+
+</body>
+</html>

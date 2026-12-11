@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda | Registro de Datos</title>
+    <link rel="stylesheet" href="estiloss.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container">
+            <h1 class="main-title">Tienda</h1>
+            <nav class="main-nav" aria-label="Navegación principal">
+                <a href="index.html" class="nav-link">Inicio</a>
+                <a href="registro.html" class="nav-link active" aria-current="page">Registro de Datos</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Sección de datos del usuario -->
+        <section class="form-section" aria-labelledby="form-heading">
+            <div class="container">
+                <div class="form-card">
+                    <h2 id="form-heading" class="section-title">Ingresa tus datos</h2>
+                    <p class="form-note">Los campos marcados con <span class="required-mark" aria-hidden="true">*</span> son obligatorios.</p>
+
+                    <form action="#" method="post" class="user-form">
+                        <div class="form-group">
+                            <label for="nombre" class="form-label">Nombre completo <span class="required-mark" aria-hidden="true">*</span></label>
+                            <input type="text" id="nombre" name="nombre" class="form-input" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="correo" class="form-label">Correo electrónico <span class="required-mark" aria-hidden="true">*</span></label>
+                            <input type="email" id="correo" name="correo" class="form-input" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="telefono" class="form-label">Teléfono <span class="required-mark" aria-hidden="true">*</span></label>
+                            <input type="tel" id="telefono" name="telefono" class="form-input" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="direccion" class="form-label">Dirección <span class="required-mark" aria-hidden="true">*</span></label>
+                            <input type="text" id="direccion" name="direccion" class="form-input" required>
+                        </div>
+
+                        <button type="submit" class="btn-submit">Enviar datos</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2026 Tienda</p>
+        </div>
+    </footer>
+
+</body>
+</html>
